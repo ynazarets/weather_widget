@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="180.0" prefWidth="379.0" style="-fx-background-color: #61601570;" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.weather_app.WeatherController">
+    <opaqueInsets>
+        <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+    </opaqueInsets>
+    <children>
+        <!-- ИСПРАВЛЕНИЕ: Добавлен onAction="#getData" для привязки к методу в контроллере -->
+        <Button fx:id="getData" layoutX="233.0" layoutY="22.0" mnemonicParsing="false" onAction="#getData" prefHeight="27.0" prefWidth="114.0" style="-fx-background-color: #797c48cf;" text="SEARCH" textFill="#232504">
+            <font>
+                <Font name="Candara Bold" size="12.0" />
+            </font>
+        </Button>
+        <TextField fx:id="city" layoutX="15.0" layoutY="17.0" prefHeight="36.0" prefWidth="192.0" text="ENTER CITY...">
+            <font>
+                <Font name="Consolas Bold" size="16.0" />
+            </font></TextField>
+        <Text layoutX="25.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="t°">
+            <font>
+                <Font name="Calibri" size="22.0" />
+            </font>
+        </Text>
+        <Text layoutX="69.0" layoutY="115.0" strokeType="OUTSIDE" strokeWidth="0.0" text="feels like">
+            <font>
+                <Font name="Calibri" size="22.0" />
+            </font>
+        </Text>
+        <Text layoutX="171.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="min">
+            <font>
+                <Font name="Calibri" size="22.0" />
+            </font>
+        </Text>
+        <Text layoutX="227.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="max">
+            <font>
+                <Font name="Calibri" size="22.0" />
+            </font>
+        </Text>
+        <Text layoutX="290.0" layoutY="114.0" strokeType="OUTSIDE" strokeWidth="0.0" text="presure">
+            <font>
+                <Font name="Calibri" size="22.0" />
+            </font>
+        </Text>
+        <Separator layoutX="56.0" layoutY="90.0" orientation="VERTICAL" prefHeight="90.0" prefWidth="4.0" />
+        <Separator layoutX="156.0" layoutY="90.0" orientation="VERTICAL" prefHeight="90.0" prefWidth="4.0" />
+        <Separator layoutX="213.0" layoutY="90.0" orientation="VERTICAL" prefHeight="90.0" prefWidth="4.0" />
+        <Separator layoutX="275.0" layoutY="90.0" orientation="VERTICAL" prefHeight="90.0" prefWidth="4.0" />
+        <Separator layoutX="-1.0" layoutY="89.0" prefHeight="3.0" prefWidth="378.0" />
+        <Label fx:id="getTemp" layoutX="23.0" layoutY="121.0" text="-" />
+        <Label fx:id="getFeels" layoutX="102.0" layoutY="121.0" text="-" />
+        <Label fx:id="getMin" layoutX="181.0" layoutY="121.0" text="-" />
+        <Label fx:id="getMax" layoutX="240.0" layoutY="121.0" text="-" />
+        <Label fx:id="getPressure" layoutX="312.0" layoutY="121.0" text="-" />
+    </children>
+</AnchorPane>
